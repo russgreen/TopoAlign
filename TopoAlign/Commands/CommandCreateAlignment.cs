@@ -21,7 +21,7 @@ public class CommandCreateAlignment : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandCreateAlignment));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandCreateAlignment));
 
         CommandFlow.Initialise(commandData);
 

@@ -22,7 +22,7 @@ public class CommandDroppedKerbRamp : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandDroppedKerbRamp));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandDroppedKerbRamp));
 
         App.CachedUiApp = commandData.Application;
         App.RevitDocument = commandData.Application.ActiveUIDocument.Document;

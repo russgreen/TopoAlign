@@ -23,7 +23,7 @@ public class CommandAlignmentTool : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandAlignmentTool));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandAlignmentTool));
 
         var uidoc = commandData.Application.ActiveUIDocument;
         var doc = uidoc.Document;

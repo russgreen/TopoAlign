@@ -21,7 +21,7 @@ public class CommandGradeToSurface : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandGradeToSurface));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandGradeToSurface));
 
         App.CachedUiApp = commandData.Application;
         App.RevitDocument = commandData.Application.ActiveUIDocument.Document;

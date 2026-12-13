@@ -21,7 +21,7 @@ public class CommandSweepToToposolid : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandSweepToToposolid));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandSweepToToposolid));
 
         CommandFlow.Initialise(commandData);
 

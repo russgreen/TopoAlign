@@ -40,7 +40,7 @@ public class CommndAlignFloor : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommndAlignFloor));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommndAlignFloor));
 
         cSettings = new Services.Settings();
         cSettings.LoadSettings();

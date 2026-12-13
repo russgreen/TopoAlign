@@ -44,7 +44,7 @@ public class CommandPointsOnSurface : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandPointsOnSurface));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandPointsOnSurface));
 
         cSettings = new Services.Settings();
         cSettings.LoadSettings();

@@ -21,7 +21,7 @@ public class CommandEditProfile : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandEditProfile));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandEditProfile));
 
         CommandFlow.Initialise(commandData);
 
