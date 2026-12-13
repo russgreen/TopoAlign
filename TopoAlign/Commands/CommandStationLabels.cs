@@ -20,7 +20,7 @@ public class CommandStationLabels : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandStationLabels));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandStationLabels));
 
         CommandFlow.Initialise(commandData);
 

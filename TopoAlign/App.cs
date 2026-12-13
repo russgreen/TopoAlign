@@ -50,7 +50,7 @@ class App : IExternalApplication
                     opts.FlushPeriod = TimeSpan.FromSeconds(1.0);
                     opts.BatchSizeLimit = 1;
                     opts.MaxEventsPerRequest = 1;
-                    //opts.IncludePredicate = e => e.Properties.ContainsKey("UsageTracking");
+                    opts.IncludePredicate = UsageTracking.Include;
 
                     opts.GlobalParams["app_version"] = System.Reflection.Assembly.GetExecutingAssembly().GetName().Version?.ToString();
                     opts.GlobalParams["revit_version"] = CtrApp.VersionNumber;

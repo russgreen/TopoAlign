@@ -24,7 +24,7 @@ public class CommandSweepAlignment : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandSweepAlignment));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandSweepAlignment));
 
         CommandFlow.Initialise(commandData);
 
