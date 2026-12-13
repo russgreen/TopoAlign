@@ -29,7 +29,7 @@ public class CommandResetTopoRegion : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandResetTopoRegion));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandResetTopoRegion));
 
         _uiapp = commandData.Application;
         _uidoc = _uiapp.ActiveUIDocument;

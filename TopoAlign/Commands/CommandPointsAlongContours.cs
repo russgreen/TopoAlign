@@ -41,7 +41,7 @@ public class CommandPointsAlongContours : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandPointsAlongContours));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandPointsAlongContours));
 
         cSettings = new Services.Settings();
         cSettings.LoadSettings();

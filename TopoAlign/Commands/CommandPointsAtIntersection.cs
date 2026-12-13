@@ -46,7 +46,7 @@ public class CommandPointsAtIntersection : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandPointsAtIntersection));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandPointsAtIntersection));
 
         cSettings = new Services.Settings();
         cSettings.LoadSettings();

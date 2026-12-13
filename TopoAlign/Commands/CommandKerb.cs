@@ -23,7 +23,7 @@ public class CommandKerb : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandKerb));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandKerb));
 
         App.CachedUiApp = commandData.Application;
         App.RevitDocument = commandData.Application.ActiveUIDocument.Document;

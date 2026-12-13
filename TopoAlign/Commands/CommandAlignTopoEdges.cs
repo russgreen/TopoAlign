@@ -20,7 +20,7 @@ public class CommandAlignTopoEdges : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandAlignTopoEdges));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandAlignTopoEdges));
 
         App.CachedUiApp = commandData.Application;
         App.RevitDocument = commandData.Application.ActiveUIDocument.Document;

@@ -15,7 +15,7 @@ public class CommandAlignTopo : IExternalCommand
 
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        log.Information("{command}", nameof(CommandAlignTopo));
+        TopoAlign.Services.UsageTracking.LogCommand(log, nameof(CommandAlignTopo));
 
         App.CachedUiApp = commandData.Application;
         App.RevitDocument = commandData.Application.ActiveUIDocument.Document;
